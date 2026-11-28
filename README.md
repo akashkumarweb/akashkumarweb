@@ -1,58 +1,59 @@
+<!-- Profile README for github.com/akashkumarweb -->
+
+<div align="center">
+
+<a href="https://akashbuilds.com"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=26&duration=2800&pause=900&color=FF5A1F&center=true&vCenter=true&width=640&lines=Frontend+architecture+that+scales;Production+releases%2C+owned+end+to+end;React+%C2%B7+TypeScript+%C2%B7+Next.js" alt="Frontend architecture. Production ownership. Reliable delivery." /></a>
+
 # Akash Kumar
 
-**Frontend Developer | London, United Kingdom**
+**Frontend Engineer · 6+ years · London, United Kingdom**
 
-*Interfaces that feel effortless.*
+[![Portfolio](https://img.shields.io/badge/akashbuilds.com-0E0E0F?style=for-the-badge&logo=googlechrome&logoColor=FF5A1F)](https://akashbuilds.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0E0E0F?style=for-the-badge&logo=linkedin&logoColor=FF5A1F)](https://www.linkedin.com/in/akashbuilds)
+[![Email](https://img.shields.io/badge/contact%40akashbuilds.com-FF5A1F?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:contact@akashbuilds.com)
 
-I build responsive, interactive interfaces for real products and businesses. I've worked in frontend development since 2019, from CRM and Salesforce interfaces to customer facing websites and ecommerce experiences.
+</div>
 
-I enjoy the space between design and engineering: turning Figma designs into usable interfaces, thinking through interaction details, and writing components that are easier to maintain.
+I'm a London-based **Frontend Engineer with 6+ years of experience**, focused on React, TypeScript and Next.js. I own frontend architecture, technical delivery and production releases for ecommerce and financial services applications at Netrix.
 
-[Portfolio](https://akashbuilds.com/) · [LinkedIn](https://www.linkedin.com/in/akashbuilds/) · [Email](mailto:contact@akashbuilds.com)
+```ts
+const akash = {
+  owns: ["frontend architecture", "production releases", "design systems"],
+  ships: { lcp: "1.75s", lighthouse: 95, usersServed: "50,000+" },
+  raises: ["code quality", "accessibility (WCAG 2.1 AA)", "junior engineers"],
+};
+```
 
-## What I work on
+---
 
-**Frontend development:** JavaScript, React, TypeScript, Next.js, HTML, CSS and SCSS.
+## What I bring to a team
 
-**Product interfaces:** Dynamic forms, search and filtering, product configuration, basket and checkout interactions, and API driven UI.
+| Area | My contribution |
+| :--- | :--- |
+| **Architecture & delivery** | Own frontend implementation and production releases. Work with stakeholders to define requirements and contribute to architecture decisions. |
+| **Shared foundations** | Built a brand design system from scratch and a typed React component library reused across products. |
+| **Performance** | Improve mobile Core Web Vitals through responsive images and script optimisation. |
+| **Accessibility** | Audit against WCAG 2.1 AA using axe, keyboard navigation, screen readers and contrast checks, then resolve the issues found. |
+| **Quality & maintainability** | Review pull requests, write automated tests and migrate legacy interfaces to React so they are easier to test and change. |
+| **Engineering support** | Mentor junior developers, pair on code and contribute to technical discussions. |
 
-**UI quality:** Responsive layouts, keyboard accessibility, reusable components, visual consistency and thoughtful details.
+## Technical focus
 
-## Selected work
+**Frontend** · React, TypeScript, Next.js, JavaScript, HTML, CSS, Sass, LESS, BEM  
+**State & data** · Redux, Zustand, React Query, REST APIs  
+**Quality** · Jest, React Testing Library, Vitest, Playwright, Storybook, WCAG 2.1 AA  
+**Delivery** · Git, continuous integration, Vite, Webpack
 
-| Project | What it shows | Explore |
-| :--- | :--- | :--- |
-| **EasyTripAI** | A live travel product with a Next.js frontend and interactive user journeys. | [Live product](https://easytripai.com/) · [Case study](https://akashbuilds.com/case-studies) |
-| **Helix UI** *(in progress)* | A personal React and TypeScript component library exploring design tokens and component documentation. | [Source code](https://github.com/akashkumarweb/helix-ui) |
-| **Crypto Tracker** | A React application exploring market data, charts, search and personal watchlists. | [Source code](https://github.com/akashkumarweb/crypto-tracker) · [Demo](https://crypto-track-one.vercel.app/) |
+## Education
 
-Some commercial work is not public. I describe my responsibilities and implementation decisions without sharing private client code.
+**Master of Science in Computer Science**  
 
-## Professional experience
+---
 
-**Frontend Developer · Netrix Ltd, London**
+<div align="center">
 
-Building and improving client facing interfaces, including ecommerce interactions, responsive layouts, complex forms and integrations.
+**Open to senior frontend roles across the UK** · On-site, hybrid or remote · One month's notice
 
-**UI Developer · SMS-Magic, Pune**
+[contact@akashbuilds.com](mailto:contact@akashbuilds.com) · [akashbuilds.com](https://akashbuilds.com)
 
-Worked on CRM and Salesforce interfaces, including messaging related UI, email experiences and reusable frontend components.
-
-**Junior Web Developer · Mission India Group Developers and Builders, Pune**
-
-Built and maintained responsive web interfaces and developed a foundation in production frontend delivery.
-
-## How I approach frontend work
-
-1. Understand the user journey and the design before choosing an implementation.
-2. Use semantic HTML and accessible interaction patterns as the starting point.
-3. Keep state, components and styling understandable for the next developer.
-4. Test important behaviours, loading states and edge cases, not just the happy path.
-
-## Currently
-
-I'm developing **Helix UI** and continuing to deepen my React, TypeScript, testing and component architecture skills.
-
-I'm interested in **full time Frontend Developer and React Developer opportunities** with UK product teams, particularly London hybrid and remote roles.
-
-**[View my portfolio](https://akashbuilds.com/) · [Connect on LinkedIn](https://www.linkedin.com/in/akashbuilds/)**
+</div>
